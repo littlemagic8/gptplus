@@ -52,7 +52,7 @@
     '            <span>更多服务</span> <i class="fa-solid fa-chevron-down"></i>',
     '          </div>',
     '          <div class="dropdown-content">',
-    '            <p>其它主流/非主流AI服务均可代充，<br>需要请联系微信：<span class="wechat-id">aiccps888</span></p>',
+    '            <p>其它主流/非主流AI服务均可代充，<br>需要请联系微信：<span class="wechat-id">aiccps888</span>（优先添加） / <span class="wechat-id">aicygg789</span></p>',
     '            <img src="assets/support-wechat-qrcode.jpg" alt="微信二维码">',
     '          </div>',
     '        </div>',
